@@ -11,7 +11,7 @@ class USDPriceUseCase {
     func fetchItems() -> Observable<[USDPrice.Price]> {
         let itemsObservable = Observable<[USDPrice.Price]>.create { observer in
             DispatchQueue.global()
-                .asyncAfter(deadline: .now() + 2) { // Note: add 2 seconds to simulate API response time
+                .asyncAfter(deadline: .now() + 1) { // Note: add 2 seconds to simulate API response time -> reduce to 1s
                 let path = Bundle.main.path(forResource: "usdPrices", ofType: "json")!
                 guard let data = try? Data(contentsOf: URL(fileURLWithPath: path)) else {
                     observer.onError(NSError(domain: "File Error", code: 404, userInfo: nil))

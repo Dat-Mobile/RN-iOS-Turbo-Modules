@@ -1,12 +1,12 @@
-
 import Foundation
 
-final class Dependency {
+@objcMembers
+final class Dependency: NSObject {
     static let shared = Dependency()
     private var registerMap: [ObjectIdentifier: (Dependency) -> Any] = [:]
     private var resolveMap: [ObjectIdentifier: Any] = [:]
     
-    init() {}
+    override init() { }
     func register<T>(_ type: T.Type, block: @escaping (Dependency) -> T) {
         registerMap[ObjectIdentifier(type)] = block
     }
@@ -30,5 +30,10 @@ final class Dependency {
         resolveMap[key] = newService
         // Returns the new service
         return newService
+    }
+    
+    // ObjC helper
+    func resolveFeatureFlagProvider() -> FeatureFlagProvider? {
+        resolve(FeatureFlagProvider.self)
     }
 }

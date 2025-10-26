@@ -1,4 +1,3 @@
-
 import Foundation
 import RxSwift
 
@@ -29,11 +28,19 @@ public class RNNativeInterviewEventsEmitterModuleImpl: NSObject {
     }
 }
 
+private extension FeatureFlagType {
+    var jsKey: String {
+        switch self {
+        case .supportEUR: return "supportEUR"
+        }
+    }
+}
+
 extension Dictionary where Key == FeatureFlagType, Value == Bool {
     func toStringDictionary() -> [String: Bool] {
         var result: [String: Bool] = [:]
         for (key, value) in self {
-            result[key.rawValue] = value
+            result[key.jsKey] = value
         }
         return result
     }

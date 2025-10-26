@@ -2,51 +2,94 @@ import NativeInterviewModule, {
   InterviewEventsEmitter,
   FeatureFlagMap,
   FEATUREFLAG_DATA_CHANGED_EVENT,
-} from '../specs/NativeInterviewModule'
-import {useCallback, useEffect, useState} from 'react'
-
-// TODO: Implement the native module interface
-// 1. Create a Turbo Module for price list fetching
-// 2. Implement event emitter for feature flag changes
-// 3. Add proper TypeScript types
+} from "../specs/NativeInterviewModule";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 export const useisEURSupportedFlagChange = () => {
-  const [isEURSupported, setIsEURSupported] = useState<boolean | null>(null)
+  const [isEURSupported, setIsEURSupported] = useState<boolean | null>(null);
 
   useEffect(() => {
-    // TODO: Implement feature flag subscription
-    // 1. Subscribe to feature flag changes
-    // 2. Update state when flag changes
-    // 3. Clean up subscription on unmount
-  }, [])
+    // Subscribe to native feature flag emitter
+    const sub = InterviewEventsEmitter.addListener(
+      FEATUREFLAG_DATA_CHANGED_EVENT,
+      (data: FeatureFlagMap) => {
+        if (typeof data?.supportEUR === "boolean") {
+          setIsEURSupported(data.supportEUR);
+        }
+      }
+    );
+
+    return () => {
+      sub.remove();
+    };
+  }, []);
 
   return {
     isEURSupported,
-  }
-}
+  };
+};
 
 export const useFetchPriceList = () => {
-  const {isEURSupported} = useisEURSupportedFlagChange()
-  const [priceList, setPriceList] = useState<CryptoCurrency[]>([])
+  const { isEURSupported } = useisEURSupportedFlagChange();
+  const [priceList, setPriceList] = useState<CryptoCurrency[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const lastFlagRef = useRef<boolean | null>(null);
 
-  // TODO: Implement price list fetching
-  // 1. Create a memoized fetch function
-  // 2. Handle both USD and EUR price formats
-  // 5. Optimize re-renders using proper hooks
+  const normalize = useCallback((raw: any[]): CryptoCurrency[] => {
+    if (!Array.isArray(raw)) return [];
+    return raw.map((item, index) => {
+      const id = Number(item.id) || index + 1;
+      const name = String(item.name || "");
+      const usd = Number(item.usd ?? item.price) || 0;
+      const eurVal = item.eur != null ? Number(item.eur) : undefined;
+      const tags = Array.isArray(item.tags)
+        ? item.tags.map((t: any) => String(t))
+        : [];
+      return { id, name, usd, eur: eurVal, tags };
+    });
+  }, []);
+
+  const fetchData = useCallback(async () => {
+    setLoading(true);
+    setError(null);
+    try {
+      if (!NativeInterviewModule) {
+        if (__DEV__)
+          console.warn("[useFetchPriceList] NativeInterviewModule unavailable");
+        throw new Error("Native module not available");
+      }
+      const result = await NativeInterviewModule.fetchPriceList();
+
+      // Native returns plain array (patched implementation). If future changes wrap in object, adjust here.
+      const normalized = normalize((result as any) ?? []);
+      setPriceList(normalized);
+    } catch (e: any) {
+      setError(e?.message || "Failed to load prices");
+    } finally {
+      setLoading(false);
+    }
+  }, [normalize]);
+
+  // Refetch when flag changes (avoid duplicate initial run)
+  useEffect(() => {
+    if (lastFlagRef.current === isEURSupported) return;
+    lastFlagRef.current = isEURSupported;
+    fetchData();
+  }, [isEURSupported, fetchData]);
 
   return {
     priceList,
-  }
-}
+    loading,
+    error,
+    refetch: fetchData,
+  };
+};
 
 export interface CryptoCurrency {
-  id: number
-  name: string
-  usd: number
-  eur?: number
-  tags: string[]
+  id: number;
+  name: string;
+  usd: number;
+  eur?: number;
+  tags: string[];
 }
-
-// TODO: Implement price list normalization
-// 1. Handle both price formats (USD-only and USD/EUR)
-// 2. Add proper type checking where necessary

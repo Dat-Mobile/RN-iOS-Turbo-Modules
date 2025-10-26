@@ -17,23 +17,23 @@
 		1F9670222C91A8D5004DB8FD /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 1F9670212C91A8D5004DB8FD /* RxCocoa */; };
 		1F9670242C91A8D5004DB8FD /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 1F9670232C91A8D5004DB8FD /* RxRelay */; };
 		1F9670262C91A8D5004DB8FD /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 1F9670252C91A8D5004DB8FD /* RxSwift */; };
-		1F9670292C91AE12004DB8FD /* usdPrices.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F9670272C91A919004DB8FD /* usdPrices.json */; };
 		1F96702D2C92C073004DB8FD /* Dependency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F96702C2C92C073004DB8FD /* Dependency.swift */; };
 		1F9670332C92C0C3004DB8FD /* AllPriceUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9670322C92C0C3004DB8FD /* AllPriceUseCase.swift */; };
 		1F9670352C92C966004DB8FD /* SettingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9670342C92C965004DB8FD /* SettingViewController.swift */; };
 		1F9670392C931DC1004DB8FD /* USDPriceUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9670382C931DC0004DB8FD /* USDPriceUseCase.swift */; };
 		1F96703B2C931FD3004DB8FD /* FeatureFlagProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F96703A2C931FD3004DB8FD /* FeatureFlagProvider.swift */; };
-		1F96703C2C932731004DB8FD /* allPrices.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F9670372C931B8A004DB8FD /* allPrices.json */; };
 		1F9670422C939F76004DB8FD /* USDItemDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9670412C939F76004DB8FD /* USDItemDetailsViewController.swift */; };
 		1FBEC5A32C940DE300732A9C /* CDC_InterviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FBEC5A22C940DE300732A9C /* CDC_InterviewTests.swift */; };
 		1FBEC5AA2C940E4400732A9C /* RxTest in Frameworks */ = {isa = PBXBuildFile; productRef = 1FBEC5A92C940E4400732A9C /* RxTest */; };
-		1FC800FF2DC4A26D00123F7C /* RNNativeInterviewModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = 1FC800FC2DC4A26D00123F7C /* RNNativeInterviewModule.mm */; };
 		1FC801062DC4A28700123F7C /* RNNativeInterviewEventsEmitterModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 1FC801022DC4A28700123F7C /* RNNativeInterviewEventsEmitterModule.m */; };
 		1FE416C52DCB0FC800E26582 /* RNNativeInterviewEventsEmitterModuleImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE416C42DCB0FC400E26582 /* RNNativeInterviewEventsEmitterModuleImpl.swift */; };
+		43A7FE422E99219F0058ED44 /* RNNativeInterviewModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43A7FE412E99219F0058ED44 /* RNNativeInterviewModule.swift */; };
+		43A7FE4B2E9986060058ED44 /* RNNativeInterviewModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = 43A7FE4A2E9986060058ED44 /* RNNativeInterviewModule.mm */; };
+		43A7FE4E2E9A43260058ED44 /* allPrices.json in Resources */ = {isa = PBXBuildFile; fileRef = 43A7FE4C2E9A43260058ED44 /* allPrices.json */; };
+		43A7FE4F2E9A43260058ED44 /* usdPrices.json in Resources */ = {isa = PBXBuildFile; fileRef = 43A7FE4D2E9A43260058ED44 /* usdPrices.json */; };
 		4B31FB7D2CE5E7A70007EF72 /* fetchFailure.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */; };
 		4B9CB95B2CEB26F700279940 /* NumberFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */; };
 		4BBD82A72DB50BD000DA21CB /* RNPriceListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BBD82A62DB50BCB00DA21CB /* RNPriceListViewController.swift */; };
-		7E77E251E7A0B89B7D427BC5 /* libPods-CDC_InterviewTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 9102A07E63048AC142E4080C /* libPods-CDC_InterviewTests.a */; };
 		80C317A420D14B3D5F32B2A3 /* libPods-CDC_Interview.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B817B8C58710A34DA3A0079 /* libPods-CDC_Interview.a */; };
 /* End PBXBuildFile section */
 
@@ -56,32 +56,31 @@
 		1F9670152C91A7E3004DB8FD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		1F9670172C91A7E3004DB8FD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		1F96701D2C91A806004DB8FD /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
-		1F9670272C91A919004DB8FD /* usdPrices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = usdPrices.json; sourceTree = "<group>"; };
 		1F96702C2C92C073004DB8FD /* Dependency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dependency.swift; sourceTree = "<group>"; };
 		1F9670322C92C0C3004DB8FD /* AllPriceUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllPriceUseCase.swift; sourceTree = "<group>"; };
 		1F9670342C92C965004DB8FD /* SettingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingViewController.swift; sourceTree = "<group>"; };
-		1F9670372C931B8A004DB8FD /* allPrices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = allPrices.json; sourceTree = "<group>"; };
 		1F9670382C931DC0004DB8FD /* USDPriceUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USDPriceUseCase.swift; sourceTree = "<group>"; };
 		1F96703A2C931FD3004DB8FD /* FeatureFlagProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureFlagProvider.swift; sourceTree = "<group>"; };
 		1F9670412C939F76004DB8FD /* USDItemDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USDItemDetailsViewController.swift; sourceTree = "<group>"; };
 		1FBEC5A02C940DE300732A9C /* CDC_InterviewTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CDC_InterviewTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1FBEC5A22C940DE300732A9C /* CDC_InterviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDC_InterviewTests.swift; sourceTree = "<group>"; };
 		1FC800FB2DC4A26D00123F7C /* RNNativeInterviewModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RNNativeInterviewModule.h; sourceTree = "<group>"; };
-		1FC800FC2DC4A26D00123F7C /* RNNativeInterviewModule.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = RNNativeInterviewModule.mm; sourceTree = "<group>"; };
 		1FC801012DC4A28700123F7C /* RNNativeInterviewEventsEmitterModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RNNativeInterviewEventsEmitterModule.h; sourceTree = "<group>"; };
 		1FC801022DC4A28700123F7C /* RNNativeInterviewEventsEmitterModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RNNativeInterviewEventsEmitterModule.m; sourceTree = "<group>"; };
 		1FC801072DC4A5EE00123F7C /* CDC_Interview-header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CDC_Interview-header.h"; sourceTree = "<group>"; };
 		1FE416C42DCB0FC400E26582 /* RNNativeInterviewEventsEmitterModuleImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RNNativeInterviewEventsEmitterModuleImpl.swift; sourceTree = "<group>"; };
-		26598D3DAD2F162663CA0B3B /* Pods-CDC_InterviewTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CDC_InterviewTests.release.xcconfig"; path = "Target Support Files/Pods-CDC_InterviewTests/Pods-CDC_InterviewTests.release.xcconfig"; sourceTree = "<group>"; };
 		35B634B6CBF838303622715C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = ../PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		43A7FE412E99219F0058ED44 /* RNNativeInterviewModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RNNativeInterviewModule.swift; sourceTree = "<group>"; };
+		43A7FE432E992D280058ED44 /* CDC_Interview-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CDC_Interview-Bridging-Header.h"; sourceTree = "<group>"; };
+		43A7FE4A2E9986060058ED44 /* RNNativeInterviewModule.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = RNNativeInterviewModule.mm; sourceTree = "<group>"; };
+		43A7FE4C2E9A43260058ED44 /* allPrices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = allPrices.json; sourceTree = "<group>"; };
+		43A7FE4D2E9A43260058ED44 /* usdPrices.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = usdPrices.json; sourceTree = "<group>"; };
 		4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fetchFailure.json; sourceTree = "<group>"; };
 		4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberFormatter.swift; sourceTree = "<group>"; };
 		4BBD82A62DB50BCB00DA21CB /* RNPriceListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RNPriceListViewController.swift; sourceTree = "<group>"; };
 		5B817B8C58710A34DA3A0079 /* libPods-CDC_Interview.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-CDC_Interview.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8AF3879191D3E1A3439EE3F8 /* Pods-CDC_Interview.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CDC_Interview.debug.xcconfig"; path = "Target Support Files/Pods-CDC_Interview/Pods-CDC_Interview.debug.xcconfig"; sourceTree = "<group>"; };
-		9102A07E63048AC142E4080C /* libPods-CDC_InterviewTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-CDC_InterviewTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AF2154F37C0CF37F6FBE3A59 /* Pods-CDC_Interview.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CDC_Interview.release.xcconfig"; path = "Target Support Files/Pods-CDC_Interview/Pods-CDC_Interview.release.xcconfig"; sourceTree = "<group>"; };
-		F42E5186AAE62CD0DC0D364C /* Pods-CDC_InterviewTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CDC_InterviewTests.debug.xcconfig"; path = "Target Support Files/Pods-CDC_InterviewTests/Pods-CDC_InterviewTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,7 +100,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				1FBEC5AA2C940E4400732A9C /* RxTest in Frameworks */,
-				7E77E251E7A0B89B7D427BC5 /* libPods-CDC_InterviewTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,6 +129,7 @@
 		1F9670082C91A7E1004DB8FD /* CDC_Interview */ = {
 			isa = PBXGroup;
 			children = (
+				43A7FE432E992D280058ED44 /* CDC_Interview-Bridging-Header.h */,
 				1F9670092C91A7E1004DB8FD /* AppDelegate.swift */,
 				1F96700B2C91A7E1004DB8FD /* SceneDelegate.swift */,
 				1FC801072DC4A5EE00123F7C /* CDC_Interview-header.h */,
@@ -143,9 +142,9 @@
 				1F96700F2C91A7E1004DB8FD /* Main.storyboard */,
 				1F9670122C91A7E3004DB8FD /* Assets.xcassets */,
 				1F9670142C91A7E3004DB8FD /* LaunchScreen.storyboard */,
-				1F9670272C91A919004DB8FD /* usdPrices.json */,
-				1F9670372C931B8A004DB8FD /* allPrices.json */,
 				4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */,
+				43A7FE4C2E9A43260058ED44 /* allPrices.json */,
+				43A7FE4D2E9A43260058ED44 /* usdPrices.json */,
 				1F9670172C91A7E3004DB8FD /* Info.plist */,
 				35B634B6CBF838303622715C /* PrivacyInfo.xcprivacy */,
 			);
@@ -156,7 +155,6 @@
 			isa = PBXGroup;
 			children = (
 				5B817B8C58710A34DA3A0079 /* libPods-CDC_Interview.a */,
-				9102A07E63048AC142E4080C /* libPods-CDC_InterviewTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -217,8 +215,9 @@
 		1FC800FE2DC4A26D00123F7C /* RNNativeInterviewModule */ = {
 			isa = PBXGroup;
 			children = (
+				43A7FE4A2E9986060058ED44 /* RNNativeInterviewModule.mm */,
+				43A7FE412E99219F0058ED44 /* RNNativeInterviewModule.swift */,
 				1FC800FB2DC4A26D00123F7C /* RNNativeInterviewModule.h */,
-				1FC800FC2DC4A26D00123F7C /* RNNativeInterviewModule.mm */,
 			);
 			path = RNNativeInterviewModule;
 			sourceTree = "<group>";
@@ -238,8 +237,6 @@
 			children = (
 				8AF3879191D3E1A3439EE3F8 /* Pods-CDC_Interview.debug.xcconfig */,
 				AF2154F37C0CF37F6FBE3A59 /* Pods-CDC_Interview.release.xcconfig */,
-				F42E5186AAE62CD0DC0D364C /* Pods-CDC_InterviewTests.debug.xcconfig */,
-				26598D3DAD2F162663CA0B3B /* Pods-CDC_InterviewTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -284,7 +281,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1FBEC5A82C940DE300732A9C /* Build configuration list for PBXNativeTarget "CDC_InterviewTests" */;
 			buildPhases = (
-				0FD5536BBD82D947C777BEC7 /* [CP] Check Pods Manifest.lock */,
 				1FBEC59C2C940DE300732A9C /* Sources */,
 				1FBEC59D2C940DE300732A9C /* Frameworks */,
 				1FBEC59E2C940DE300732A9C /* Resources */,
@@ -348,11 +344,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1F96703C2C932731004DB8FD /* allPrices.json in Resources */,
-				1F9670292C91AE12004DB8FD /* usdPrices.json in Resources */,
 				1F9670132C91A7E3004DB8FD /* Assets.xcassets in Resources */,
 				4B31FB7D2CE5E7A70007EF72 /* fetchFailure.json in Resources */,
 				1F9670162C91A7E3004DB8FD /* Base in Resources */,
+				43A7FE4E2E9A43260058ED44 /* allPrices.json in Resources */,
+				43A7FE4F2E9A43260058ED44 /* usdPrices.json in Resources */,
 				1F9670112C91A7E1004DB8FD /* Base in Resources */,
 				0062018046A6E5A3E4A417B1 /* PrivacyInfo.xcprivacy in Resources */,
 			);
@@ -383,28 +379,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-CDC_Interview/Pods-CDC_Interview-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		0FD5536BBD82D947C777BEC7 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-CDC_InterviewTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 		85292D45E441D465E39E0146 /* [CP] Check Pods Manifest.lock */ = {
@@ -453,7 +427,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1FC800FF2DC4A26D00123F7C /* RNNativeInterviewModule.mm in Sources */,
 				1F9670332C92C0C3004DB8FD /* AllPriceUseCase.swift in Sources */,
 				4B9CB95B2CEB26F700279940 /* NumberFormatter.swift in Sources */,
 				4BBD82A72DB50BD000DA21CB /* RNPriceListViewController.swift in Sources */,
@@ -463,10 +436,12 @@
 				1FC801062DC4A28700123F7C /* RNNativeInterviewEventsEmitterModule.m in Sources */,
 				1F96701E2C91A806004DB8FD /* Model.swift in Sources */,
 				1F9670422C939F76004DB8FD /* USDItemDetailsViewController.swift in Sources */,
+				43A7FE422E99219F0058ED44 /* RNNativeInterviewModule.swift in Sources */,
 				1F9670392C931DC1004DB8FD /* USDPriceUseCase.swift in Sources */,
 				1F96703B2C931FD3004DB8FD /* FeatureFlagProvider.swift in Sources */,
 				1F9670352C92C966004DB8FD /* SettingViewController.swift in Sources */,
 				1F96702D2C92C073004DB8FD /* Dependency.swift in Sources */,
+				43A7FE4B2E9986060058ED44 /* RNNativeInterviewModule.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -671,6 +646,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "CDC_Interview/CDC_Interview-header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -709,6 +685,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "CDC_Interview/CDC_Interview-header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -717,7 +694,6 @@
 		};
 		1FBEC5A62C940DE300732A9C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F42E5186AAE62CD0DC0D364C /* Pods-CDC_InterviewTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -735,7 +711,6 @@
 		};
 		1FBEC5A72C940DE300732A9C /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 26598D3DAD2F162663CA0B3B /* Pods-CDC_InterviewTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;

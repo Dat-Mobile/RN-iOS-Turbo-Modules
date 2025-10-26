@@ -11,7 +11,7 @@ class AllPriceUseCase {
     func fetchItems() -> Observable<[AllPrice.Price]> {
         let itemsObservable = Observable<[AllPrice.Price]>.create { observer in
             DispatchQueue.global()
-                .asyncAfter(deadline: .now() + 2) { // Note: add 2 seconds to simulate API response time
+                .asyncAfter(deadline: .now() + 1) { // Note: add 2 seconds to simulate API response time -> reduce to 1s
                 let path = Bundle.main.path(forResource: "allPrices", ofType: "json")!
                 guard let data = try? Data(contentsOf: URL(fileURLWithPath: path)),
                       let allPrices = try? JSONDecoder().decode(AllPrice.self, from: data) else {

@@ -17,10 +17,6 @@ end
 target 'CDC_Interview' do
   config = use_native_modules!
 
-  target 'CDC_InterviewTests' do
-    inherit! :search_paths
-  end
-
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.

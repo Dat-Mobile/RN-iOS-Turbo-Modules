@@ -1,12 +1,15 @@
 import UIKit
-
 import React
 import React_RCTAppDelegate
+import ReactAppDependencyProvider
 
 @main
 class AppDelegate: RCTAppDelegate {
     override func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+
+        self.dependencyProvider = RCTAppDependencyProvider()
+        
+        // Prevent RCTAppDelegate from auto-creating window/root (we embed RN manually)
         super.automaticallyLoadReactNativeWindow = false
         super.application(application, didFinishLaunchingWithOptions: launchOptions)
 
@@ -47,4 +50,3 @@ class AppDelegate: RCTAppDelegate {
         // Use this method to release any resources that were specific to the discarded scenes, as they will not return.
     }
 }
-

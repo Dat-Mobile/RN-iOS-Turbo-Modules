@@ -1,13 +1,13 @@
-
 import Foundation
 import RxCocoa
 import RxSwift
 
-enum FeatureFlagType: String, Codable {
-    case supportEUR
+@objc enum FeatureFlagType: Int, Codable {
+    case supportEUR = 0
 }
 
-class FeatureFlagProvider {
+@objcMembers
+class FeatureFlagProvider: NSObject {
     let flagsRelay: BehaviorRelay<[FeatureFlagType: Bool]> = .init(
         value: [
             .supportEUR: false
@@ -15,9 +15,7 @@ class FeatureFlagProvider {
     )
     
     func observeFlagValue(falg: FeatureFlagType) -> Observable<Bool> {
-        flagsRelay.map {
-            $0[falg] ?? false
-        }
+        flagsRelay.map { $0[falg] ?? false }
     }
     
     func getValue(falg: FeatureFlagType) -> Bool {
